@@ -1,0 +1,25 @@
+# Large case-study SQL dump (distributed separately outside git history)
+RE_census.sql
+*.sql.gz
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Workflow run outputs and temporary databases
+work/
+study_work/
+analysis_tables/
+study_tables/
+results/
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
